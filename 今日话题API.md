@@ -1,8 +1,10 @@
-接口地址： GET  /api/today_topic/  
+接口地址： GET  /api/today_topic/
+
 描述：获取今日话题以及话题讨论
 
 返回：
-{
+
+`{
     'success': 1 //1 成功 0 失败
     'topic': {
             'id': 1,  //topic id
@@ -36,7 +38,7 @@
     'msg': 'message info',
     'errcode': 'errcode',
 }
-
+`
 
 
 接口地址： POST  /api/delete_discussion/  
